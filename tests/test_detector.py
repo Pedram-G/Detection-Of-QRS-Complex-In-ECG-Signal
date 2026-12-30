@@ -94,3 +94,28 @@ def test_rejects_bad_input():
         detect_qrs(np.array([]), fs=360)
     with pytest.raises(ValueError):
         detect_qrs(np.zeros((2, 100)), fs=360)
+
+
+def test_matched_reference_mask_and_fn_by_beat_type():
+    from collections import Counter
+
+    from qrs_detection.evaluate import fn_by_beat_type_table, matched_reference_mask
+
+    reference = np.array([100, 200, 300, 400])
+    detected = np.array([102, 305])
+    mask = matched_reference_mask(reference, detected, tolerance=10)
+    assert mask.tolist() == [True, False, True, False]
+    rows = fn_by_beat_type_table(Counter({"N": 1, "V": 1}), Counter({"N": 3, "V": 1}))
+    assert rows[0]["symbol"] == "N"  # ties broken by symbol
+    assert {r["symbol"]: r["miss_rate"] for r in rows} == {"N": 1 / 3, "V": 1.0}
+
+
+def test_hrv_measures_on_regular_rhythm():
+    from qrs_detection.hrv import hrv_measures, rr_intervals_ms
+
+    peaks = np.arange(0, 360 * 60, 360)  # 60 bpm at 360 Hz
+    rr = rr_intervals_ms(peaks, fs=360)
+    measures = hrv_measures(rr)
+    assert measures["mean_hr_bpm"] == pytest.approx(60.0)
+    assert measures["sdnn_ms"] == pytest.approx(0.0)
+    assert measures["rmssd_ms"] == pytest.approx(0.0)
