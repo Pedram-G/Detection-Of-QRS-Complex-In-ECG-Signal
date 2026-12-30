@@ -1,0 +1,514 @@
+{
+  "protocol": {
+    "database": "MIT-BIH Arrhythmia Database (PhysioNet mitdb 1.0.0)",
+    "channel": "first channel of each record",
+    "matching_tolerance_ms": 150,
+    "metrics": "sensitivity and positive predictivity per ANSI/AAMI EC57"
+  },
+  "all_48_records": {
+    "records": 48,
+    "beats": 109494,
+    "tp": 108365,
+    "fp": 598,
+    "fn": 1129,
+    "gross_sensitivity": 0.9896889327269074,
+    "gross_positive_predictivity": 0.9945118985343648,
+    "average_sensitivity": 0.9900338888489285,
+    "average_positive_predictivity": 0.9940203353224245,
+    "failure_rate": 0.01577255374723729
+  },
+  "aami_44_records_excl_paced": {
+    "records": 44,
+    "beats": 100733,
+    "tp": 99640,
+    "fp": 586,
+    "fn": 1093,
+    "gross_sensitivity": 0.9891495339163928,
+    "gross_positive_predictivity": 0.9941532137369545,
+    "average_sensitivity": 0.9895034245158523,
+    "average_positive_predictivity": 0.9936011987009586,
+    "failure_rate": 0.016667824843894254
+  },
+  "per_record": [
+    {
+      "record": "100",
+      "channel": "MLII",
+      "beats": 2273,
+      "tp": 2272,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9995600527936648,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "101",
+      "channel": "MLII",
+      "beats": 1865,
+      "tp": 1864,
+      "fp": 4,
+      "fn": 1,
+      "sensitivity": 0.9994638069705094,
+      "positive_predictivity": 0.9978586723768736
+    },
+    {
+      "record": "102",
+      "channel": "V5",
+      "beats": 2187,
+      "tp": 2184,
+      "fp": 4,
+      "fn": 3,
+      "sensitivity": 0.9986282578875172,
+      "positive_predictivity": 0.9981718464351006
+    },
+    {
+      "record": "103",
+      "channel": "MLII",
+      "beats": 2084,
+      "tp": 2083,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9995201535508638,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "104",
+      "channel": "V5",
+      "beats": 2229,
+      "tp": 2221,
+      "fp": 4,
+      "fn": 8,
+      "sensitivity": 0.9964109466128309,
+      "positive_predictivity": 0.9982022471910112
+    },
+    {
+      "record": "105",
+      "channel": "MLII",
+      "beats": 2572,
+      "tp": 2551,
+      "fp": 59,
+      "fn": 21,
+      "sensitivity": 0.9918351477449455,
+      "positive_predictivity": 0.9773946360153257
+    },
+    {
+      "record": "106",
+      "channel": "MLII",
+      "beats": 2027,
+      "tp": 2014,
+      "fp": 1,
+      "fn": 13,
+      "sensitivity": 0.9935865811544153,
+      "positive_predictivity": 0.9995037220843672
+    },
+    {
+      "record": "107",
+      "channel": "MLII",
+      "beats": 2137,
+      "tp": 2121,
+      "fp": 2,
+      "fn": 16,
+      "sensitivity": 0.9925128685072532,
+      "positive_predictivity": 0.999057936881771
+    },
+    {
+      "record": "108",
+      "channel": "MLII",
+      "beats": 1763,
+      "tp": 1677,
+      "fp": 178,
+      "fn": 86,
+      "sensitivity": 0.9512195121951219,
+      "positive_predictivity": 0.9040431266846362
+    },
+    {
+      "record": "109",
+      "channel": "MLII",
+      "beats": 2532,
+      "tp": 2530,
+      "fp": 0,
+      "fn": 2,
+      "sensitivity": 0.9992101105845181,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "111",
+      "channel": "MLII",
+      "beats": 2124,
+      "tp": 2121,
+      "fp": 0,
+      "fn": 3,
+      "sensitivity": 0.998587570621469,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "112",
+      "channel": "MLII",
+      "beats": 2539,
+      "tp": 2539,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "113",
+      "channel": "MLII",
+      "beats": 1795,
+      "tp": 1794,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9994428969359331,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "114",
+      "channel": "V5",
+      "beats": 1879,
+      "tp": 1841,
+      "fp": 6,
+      "fn": 38,
+      "sensitivity": 0.979776476849388,
+      "positive_predictivity": 0.9967514889009204
+    },
+    {
+      "record": "115",
+      "channel": "MLII",
+      "beats": 1953,
+      "tp": 1952,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9994879672299027,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "116",
+      "channel": "MLII",
+      "beats": 2412,
+      "tp": 2387,
+      "fp": 4,
+      "fn": 25,
+      "sensitivity": 0.9896351575456053,
+      "positive_predictivity": 0.9983270598076118
+    },
+    {
+      "record": "117",
+      "channel": "MLII",
+      "beats": 1535,
+      "tp": 1535,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "118",
+      "channel": "MLII",
+      "beats": 2278,
+      "tp": 2278,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "119",
+      "channel": "MLII",
+      "beats": 1987,
+      "tp": 1987,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "121",
+      "channel": "MLII",
+      "beats": 1863,
+      "tp": 1861,
+      "fp": 0,
+      "fn": 2,
+      "sensitivity": 0.9989264626945786,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "122",
+      "channel": "MLII",
+      "beats": 2476,
+      "tp": 2475,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9995961227786753,
+      "positive_predictivity": 0.9995961227786753
+    },
+    {
+      "record": "123",
+      "channel": "MLII",
+      "beats": 1518,
+      "tp": 1515,
+      "fp": 0,
+      "fn": 3,
+      "sensitivity": 0.9980237154150198,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "124",
+      "channel": "MLII",
+      "beats": 1619,
+      "tp": 1618,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9993823347745522,
+      "positive_predictivity": 0.9993823347745522
+    },
+    {
+      "record": "200",
+      "channel": "MLII",
+      "beats": 2601,
+      "tp": 2597,
+      "fp": 2,
+      "fn": 4,
+      "sensitivity": 0.9984621299500193,
+      "positive_predictivity": 0.9992304732589458
+    },
+    {
+      "record": "201",
+      "channel": "MLII",
+      "beats": 1963,
+      "tp": 1901,
+      "fp": 0,
+      "fn": 62,
+      "sensitivity": 0.9684156902699949,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "202",
+      "channel": "MLII",
+      "beats": 2136,
+      "tp": 2125,
+      "fp": 1,
+      "fn": 11,
+      "sensitivity": 0.9948501872659176,
+      "positive_predictivity": 0.9995296331138288
+    },
+    {
+      "record": "203",
+      "channel": "MLII",
+      "beats": 2980,
+      "tp": 2623,
+      "fp": 14,
+      "fn": 357,
+      "sensitivity": 0.8802013422818792,
+      "positive_predictivity": 0.9946909366704588
+    },
+    {
+      "record": "205",
+      "channel": "MLII",
+      "beats": 2656,
+      "tp": 2651,
+      "fp": 1,
+      "fn": 5,
+      "sensitivity": 0.9981174698795181,
+      "positive_predictivity": 0.9996229260935143
+    },
+    {
+      "record": "207",
+      "channel": "MLII",
+      "beats": 1860,
+      "tp": 1849,
+      "fp": 251,
+      "fn": 11,
+      "sensitivity": 0.9940860215053764,
+      "positive_predictivity": 0.8804761904761905
+    },
+    {
+      "record": "208",
+      "channel": "MLII",
+      "beats": 2955,
+      "tp": 2938,
+      "fp": 8,
+      "fn": 17,
+      "sensitivity": 0.9942470389170897,
+      "positive_predictivity": 0.9972844534962662
+    },
+    {
+      "record": "209",
+      "channel": "MLII",
+      "beats": 3005,
+      "tp": 3005,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9993348852677086
+    },
+    {
+      "record": "210",
+      "channel": "MLII",
+      "beats": 2650,
+      "tp": 2605,
+      "fp": 2,
+      "fn": 45,
+      "sensitivity": 0.9830188679245283,
+      "positive_predictivity": 0.9992328346758726
+    },
+    {
+      "record": "212",
+      "channel": "MLII",
+      "beats": 2748,
+      "tp": 2747,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9996360989810772,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "213",
+      "channel": "MLII",
+      "beats": 3251,
+      "tp": 3248,
+      "fp": 0,
+      "fn": 3,
+      "sensitivity": 0.9990772070132267,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "214",
+      "channel": "MLII",
+      "beats": 2262,
+      "tp": 2259,
+      "fp": 5,
+      "fn": 3,
+      "sensitivity": 0.9986737400530504,
+      "positive_predictivity": 0.997791519434629
+    },
+    {
+      "record": "215",
+      "channel": "MLII",
+      "beats": 3363,
+      "tp": 3360,
+      "fp": 0,
+      "fn": 3,
+      "sensitivity": 0.9991079393398751,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "217",
+      "channel": "MLII",
+      "beats": 2208,
+      "tp": 2199,
+      "fp": 2,
+      "fn": 9,
+      "sensitivity": 0.9959239130434783,
+      "positive_predictivity": 0.9990913221263062
+    },
+    {
+      "record": "219",
+      "channel": "MLII",
+      "beats": 2154,
+      "tp": 2151,
+      "fp": 0,
+      "fn": 3,
+      "sensitivity": 0.9986072423398329,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "220",
+      "channel": "MLII",
+      "beats": 2048,
+      "tp": 2048,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "221",
+      "channel": "MLII",
+      "beats": 2427,
+      "tp": 2419,
+      "fp": 0,
+      "fn": 8,
+      "sensitivity": 0.9967037494849609,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "222",
+      "channel": "MLII",
+      "beats": 2483,
+      "tp": 2350,
+      "fp": 28,
+      "fn": 133,
+      "sensitivity": 0.9464357631896899,
+      "positive_predictivity": 0.9882253994953742
+    },
+    {
+      "record": "223",
+      "channel": "MLII",
+      "beats": 2605,
+      "tp": 2593,
+      "fp": 0,
+      "fn": 12,
+      "sensitivity": 0.9953934740882917,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "228",
+      "channel": "MLII",
+      "beats": 2053,
+      "tp": 1846,
+      "fp": 12,
+      "fn": 207,
+      "sensitivity": 0.899171943497321,
+      "positive_predictivity": 0.9935414424111948
+    },
+    {
+      "record": "230",
+      "channel": "MLII",
+      "beats": 2256,
+      "tp": 2256,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "231",
+      "channel": "MLII",
+      "beats": 1571,
+      "tp": 1571,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "232",
+      "channel": "MLII",
+      "beats": 1780,
+      "tp": 1777,
+      "fp": 6,
+      "fn": 3,
+      "sensitivity": 0.998314606741573,
+      "positive_predictivity": 0.9966348850252383
+    },
+    {
+      "record": "233",
+      "channel": "MLII",
+      "beats": 3079,
+      "tp": 3074,
+      "fp": 0,
+      "fn": 5,
+      "sensitivity": 0.9983760961351088,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "234",
+      "channel": "MLII",
+      "beats": 2753,
+      "tp": 2753,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    }
+  ]
+}
