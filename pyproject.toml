@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qrs-detection-pan-tompkins"
-version = "1.0.0"
+version = "1.1.0"
 description = "Pan-Tompkins QRS detection rebuilt in Python from the original bachelor's project, evaluated on the MIT-BIH Arrhythmia Database (sensitivity and positive predictivity per ANSI/AAMI EC57)."
 authors = [{ name = "Pedram Ghiasvand" }]
 keywords = ["ecg", "qrs-detection", "pan-tompkins", "mit-bih", "biomedical-signal-processing", "physionet"]
@@ -24,15 +24,19 @@ dependencies = [
     "numpy>=1.26,<2.6",
     "scipy>=1.11",
     "matplotlib>=3.8",
-    "wfdb>=4.1",
 ]
 
 [project.urls]
-Homepage = "https://github.com/Pedram-G/Detection-Of-QRS-Complex-In-ECG-Signal"
-Repository = "https://github.com/Pedram-G/Detection-Of-QRS-Complex-In-ECG-Signal"
-Issues = "https://github.com/Pedram-G/Detection-Of-QRS-Complex-In-ECG-Signal/issues"
+Homepage = "https://github.com/Pedram-G/qrs-detection-pan-tompkins"
+Repository = "https://github.com/Pedram-G/qrs-detection-pan-tompkins"
+Issues = "https://github.com/Pedram-G/qrs-detection-pan-tompkins/issues"
 
 [project.optional-dependencies]
+# MIT-BIH evaluation, XQRS comparison, benchmark and HRV demo need WFDB;
+# the detector itself only needs NumPy/SciPy.
+eval = [
+    "wfdb>=4.1",
+]
 dev = [
     "pytest>=8.0",
     "ruff>=0.8",
@@ -42,6 +46,9 @@ dev = [
 qrs-download = "qrs_detection.data:main"
 qrs-evaluate = "qrs_detection.evaluate:main"
 qrs-figure = "qrs_detection.plotting:main"
+qrs-compare = "qrs_detection.compare:main"
+qrs-benchmark = "qrs_detection.benchmark:main"
+qrs-hrv = "qrs_detection.hrv:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
