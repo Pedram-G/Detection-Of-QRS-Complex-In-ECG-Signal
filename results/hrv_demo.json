@@ -1,0 +1,19 @@
+{
+  "record": "100",
+  "channel": "MLII",
+  "note": "RR intervals outside 300-2000 ms dropped; no ectopic editing. Demo only, not clinical HRV.",
+  "from_annotations": {
+    "intervals": 2272,
+    "mean_rr_ms": 794.593603286385,
+    "mean_hr_bpm": 75.51029828561933,
+    "sdnn_ms": 48.84614637822633,
+    "rmssd_ms": 63.23178826544665
+  },
+  "from_detections": {
+    "intervals": 2271,
+    "mean_rr_ms": 794.6279172170849,
+    "mean_hr_bpm": 75.50703757065278,
+    "sdnn_ms": 48.97401744936168,
+    "rmssd_ms": 63.596769870630375
+  }
+}

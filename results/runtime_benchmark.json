@@ -1,0 +1,403 @@
+{
+  "method": "Median of 3 timed detect passes per record after 1 warm-up; signal pre-loaded (I/O excluded); resampling included for Pan-Tompkins. Records are 30 min at 360 Hz, first channel.",
+  "machine": {
+    "platform": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "processor": "x86_64"
+  },
+  "records": 48,
+  "pan_tompkins": {
+    "median_ms_per_record": 1440.6185865004772,
+    "median_x_realtime": 1253.3213166516975
+  },
+  "xqrs": {
+    "median_ms_per_record": 118.21987849953075,
+    "median_x_realtime": 15272.912091797265
+  },
+  "per_record": [
+    {
+      "record": "100",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1399.0876910002044,
+      "pan_tompkins_x_realtime": 1290.5235084048009,
+      "xqrs_ms": 130.4864189996806,
+      "xqrs_x_realtime": 13837.114769468653
+    },
+    {
+      "record": "101",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1400.453139000092,
+      "pan_tompkins_x_realtime": 1289.2652422805822,
+      "xqrs_ms": 106.05295799996384,
+      "xqrs_x_realtime": 17025.037204112414
+    },
+    {
+      "record": "102",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1390.0889830001688,
+      "pan_tompkins_x_realtime": 1298.877681670927,
+      "xqrs_ms": 123.77757600006589,
+      "xqrs_x_realtime": 14587.097387935553
+    },
+    {
+      "record": "103",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1475.4863190000833,
+      "pan_tompkins_x_realtime": 1223.7019973042893,
+      "xqrs_ms": 100.6667199999356,
+      "xqrs_x_realtime": 17935.97283746516
+    },
+    {
+      "record": "104",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1400.1806599999327,
+      "pan_tompkins_x_realtime": 1289.5161368359727,
+      "xqrs_ms": 123.3249570004773,
+      "xqrs_x_realtime": 14640.633976045641
+    },
+    {
+      "record": "105",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1447.236033000081,
+      "pan_tompkins_x_realtime": 1247.588862068814,
+      "xqrs_ms": 141.11454100020637,
+      "xqrs_x_realtime": 12794.964592294675
+    },
+    {
+      "record": "106",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1410.0810009995257,
+      "pan_tompkins_x_realtime": 1280.4622956239398,
+      "xqrs_ms": 109.54913299974578,
+      "xqrs_x_realtime": 16481.69644172123
+    },
+    {
+      "record": "107",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1392.9635439999402,
+      "pan_tompkins_x_realtime": 1296.197279055017,
+      "xqrs_ms": 124.89377899964893,
+      "xqrs_x_realtime": 14456.72931043772
+    },
+    {
+      "record": "108",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1438.9479810006378,
+      "pan_tompkins_x_realtime": 1254.774723892368,
+      "xqrs_ms": 120.54665899995598,
+      "xqrs_x_realtime": 14978.063851244646
+    },
+    {
+      "record": "109",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1460.2238850002323,
+      "pan_tompkins_x_realtime": 1236.492276357518,
+      "xqrs_ms": 181.94457499976124,
+      "xqrs_x_realtime": 9923.65700135838
+    },
+    {
+      "record": "111",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1405.8375060003527,
+      "pan_tompkins_x_realtime": 1284.3273478258607,
+      "xqrs_ms": 135.10860200040042,
+      "xqrs_x_realtime": 13363.735016296036
+    },
+    {
+      "record": "112",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1425.5132890002642,
+      "pan_tompkins_x_realtime": 1266.600297231758,
+      "xqrs_ms": 114.97524199967302,
+      "xqrs_x_realtime": 15703.863928902976
+    },
+    {
+      "record": "113",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1357.0000199997594,
+      "pan_tompkins_x_realtime": 1330.549394948333,
+      "xqrs_ms": 98.36711899970396,
+      "xqrs_x_realtime": 18355.27535945207
+    },
+    {
+      "record": "114",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1417.408921999595,
+      "pan_tompkins_x_realtime": 1273.8423806507349,
+      "xqrs_ms": 125.951396000346,
+      "xqrs_x_realtime": 14335.335795330095
+    },
+    {
+      "record": "115",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1460.0439839996397,
+      "pan_tompkins_x_realtime": 1236.6446321770545,
+      "xqrs_ms": 105.79563299961592,
+      "xqrs_x_realtime": 17066.44692566952
+    },
+    {
+      "record": "116",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1422.9688229997919,
+      "pan_tompkins_x_realtime": 1268.8651545781756,
+      "xqrs_ms": 115.59745500017016,
+      "xqrs_x_realtime": 15619.336563706336
+    },
+    {
+      "record": "117",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1463.365056000839,
+      "pan_tompkins_x_realtime": 1233.8380967561661,
+      "xqrs_ms": 109.7180759998082,
+      "xqrs_x_realtime": 16456.31805973987
+    },
+    {
+      "record": "118",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1422.5676200003363,
+      "pan_tompkins_x_realtime": 1269.2230092760924,
+      "xqrs_ms": 153.67284800049674,
+      "xqrs_x_realtime": 11749.346609036094
+    },
+    {
+      "record": "119",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1462.723843999811,
+      "pan_tompkins_x_realtime": 1234.378972464326,
+      "xqrs_ms": 127.04711999958818,
+      "xqrs_x_realtime": 14211.700002026086
+    },
+    {
+      "record": "121",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1460.542341999826,
+      "pan_tompkins_x_realtime": 1236.2226712875201,
+      "xqrs_ms": 118.43993899947236,
+      "xqrs_x_realtime": 15244.482315746543
+    },
+    {
+      "record": "122",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1428.340389999903,
+      "pan_tompkins_x_realtime": 1264.093326910456,
+      "xqrs_ms": 128.24082099996303,
+      "xqrs_x_realtime": 14079.413571097428
+    },
+    {
+      "record": "123",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1400.0181359997441,
+      "pan_tompkins_x_realtime": 1289.665832983099,
+      "xqrs_ms": 106.75056499985658,
+      "xqrs_x_realtime": 16913.779852668522
+    },
+    {
+      "record": "124",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1395.9991980000268,
+      "pan_tompkins_x_realtime": 1293.3786481699117,
+      "xqrs_ms": 106.74537799968675,
+      "xqrs_x_realtime": 16914.601731616465
+    },
+    {
+      "record": "200",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1433.6135989997274,
+      "pan_tompkins_x_realtime": 1259.4436581902842,
+      "xqrs_ms": 121.46774100074254,
+      "xqrs_x_realtime": 14864.486164639533
+    },
+    {
+      "record": "201",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1422.4678809996476,
+      "pan_tompkins_x_realtime": 1269.3120032254724,
+      "xqrs_ms": 118.51484100043308,
+      "xqrs_x_realtime": 15234.847722986506
+    },
+    {
+      "record": "202",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1463.7965830006578,
+      "pan_tompkins_x_realtime": 1233.474361481512,
+      "xqrs_ms": 112.15225700016163,
+      "xqrs_x_realtime": 16099.145963268074
+    },
+    {
+      "record": "203",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1467.7040839997062,
+      "pan_tompkins_x_realtime": 1230.190455446002,
+      "xqrs_ms": 110.99465200004488,
+      "xqrs_x_realtime": 16267.050015660445
+    },
+    {
+      "record": "205",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1488.3108739995805,
+      "pan_tompkins_x_realtime": 1213.1575379164128,
+      "xqrs_ms": 118.79083500025445,
+      "xqrs_x_realtime": 15199.451671096413
+    },
+    {
+      "record": "207",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1491.3678510001773,
+      "pan_tompkins_x_realtime": 1210.6708310392169,
+      "xqrs_ms": 119.06637900028727,
+      "xqrs_x_realtime": 15164.277025265037
+    },
+    {
+      "record": "208",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1513.376122000409,
+      "pan_tompkins_x_realtime": 1193.0646514819716,
+      "xqrs_ms": 123.58743000004324,
+      "xqrs_x_realtime": 14609.540432671218
+    },
+    {
+      "record": "209",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1529.3093430000226,
+      "pan_tompkins_x_realtime": 1180.6346203402022,
+      "xqrs_ms": 114.73902699981409,
+      "xqrs_x_realtime": 15736.193715138279
+    },
+    {
+      "record": "210",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1457.2059069996612,
+      "pan_tompkins_x_realtime": 1239.0531405909098,
+      "xqrs_ms": 116.5453970006638,
+      "xqrs_x_realtime": 15492.294007503977
+    },
+    {
+      "record": "212",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1484.410433999983,
+      "pan_tompkins_x_realtime": 1216.3452332318868,
+      "xqrs_ms": 108.88412599979347,
+      "xqrs_x_realtime": 16582.357978967295
+    },
+    {
+      "record": "213",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1478.8713650004865,
+      "pan_tompkins_x_realtime": 1220.901018362041,
+      "xqrs_ms": 112.98585799977445,
+      "xqrs_x_realtime": 15980.367698399565
+    },
+    {
+      "record": "214",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1433.7012409996532,
+      "pan_tompkins_x_realtime": 1259.3666685373207,
+      "xqrs_ms": 110.90452600001299,
+      "xqrs_x_realtime": 16280.269351273762
+    },
+    {
+      "record": "215",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1466.999929000849,
+      "pan_tompkins_x_realtime": 1230.7809426993576,
+      "xqrs_ms": 127.88319299943396,
+      "xqrs_x_realtime": 14118.786943046905
+    },
+    {
+      "record": "217",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1446.401971999876,
+      "pan_tompkins_x_realtime": 1248.3082784096969,
+      "xqrs_ms": 118.83626300004835,
+      "xqrs_x_realtime": 15193.641317674395
+    },
+    {
+      "record": "219",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1475.5417420001322,
+      "pan_tompkins_x_realtime": 1223.6560336870455,
+      "xqrs_ms": 115.53740500039567,
+      "xqrs_x_realtime": 15627.45463730445
+    },
+    {
+      "record": "220",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1442.2891920003167,
+      "pan_tompkins_x_realtime": 1251.8679094110269,
+      "xqrs_ms": 111.0028439998132,
+      "xqrs_x_realtime": 16265.849508852172
+    },
+    {
+      "record": "221",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1489.2985559999943,
+      "pan_tompkins_x_realtime": 1212.352988782165,
+      "xqrs_ms": 125.4042649998155,
+      "xqrs_x_realtime": 14397.879972887782
+    },
+    {
+      "record": "222",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1459.0439550001975,
+      "pan_tompkins_x_realtime": 1237.4922286390688,
+      "xqrs_ms": 115.98211199998332,
+      "xqrs_x_realtime": 15567.53472083536
+    },
+    {
+      "record": "223",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1438.2157930003814,
+      "pan_tompkins_x_realtime": 1255.4135230213515,
+      "xqrs_ms": 136.6871190002712,
+      "xqrs_x_realtime": 13209.405310181228
+    },
+    {
+      "record": "228",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1438.3046359998843,
+      "pan_tompkins_x_realtime": 1255.335977068839,
+      "xqrs_ms": 116.0663979999299,
+      "xqrs_x_realtime": 15556.2297673496
+    },
+    {
+      "record": "230",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1426.7483120001998,
+      "pan_tompkins_x_realtime": 1265.5039016827677,
+      "xqrs_ms": 117.99981799958914,
+      "xqrs_x_realtime": 15301.341867847985
+    },
+    {
+      "record": "231",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1414.3973050004206,
+      "pan_tompkins_x_realtime": 1276.5547199307048,
+      "xqrs_ms": 106.51852699993469,
+      "xqrs_x_realtime": 16950.624519588622
+    },
+    {
+      "record": "232",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1438.9451670003837,
+      "pan_tompkins_x_realtime": 1254.7771777290207,
+      "xqrs_ms": 122.28187199980312,
+      "xqrs_x_realtime": 14765.521054162982
+    },
+    {
+      "record": "233",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1461.8052260002514,
+      "pan_tompkins_x_realtime": 1235.154672757508,
+      "xqrs_ms": 128.07112600057735,
+      "xqrs_x_realtime": 14098.068877347234
+    },
+    {
+      "record": "234",
+      "duration_s": 1805.5555555555557,
+      "pan_tompkins_ms": 1490.6428029999006,
+      "pan_tompkins_x_realtime": 1211.2597007961242,
+      "xqrs_ms": 109.58659900006751,
+      "xqrs_x_realtime": 16476.061599050478
+    }
+  ]
+}
