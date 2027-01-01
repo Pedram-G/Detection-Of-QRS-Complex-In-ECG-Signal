@@ -7,9 +7,11 @@
 A from-scratch Python re-implementation of the classic Pan–Tompkins QRS
 detector, evaluated beat-by-beat on the full MIT-BIH Arrhythmia Database.
 
-This project began as my bachelor's project report,
-[«تشخیص کمپلکس QRS در سیگنال ECG»](docs/qrs-detection-report.pdf)
-(*Detection of the QRS complex in the ECG signal*, Islamic Azad University,
+This project began as my bachelor's project report:
+
+<div dir="rtl" lang="fa"><a href="docs/qrs-detection-report.pdf">«تشخیص کمپلکس <bdi>QRS</bdi> در سیگنال <bdi>ECG</bdi>»</a></div>
+
+*Detection of the QRS complex in the ECG signal* (Islamic Azad University,
 Tehran East Branch, Tir 1400 / 2021, supervisor: Dr Ahmadreza Eskandari).
 The report described the algorithm and a MATLAB-style implementation but
 never quantified its own detector. This repository rebuilds the same method
@@ -289,7 +291,7 @@ docs/           original bachelor's report (Persian, 2021)
    45–50, 2001. Database: [PhysioNet mitdb 1.0.0](https://physionet.org/content/mitdb/1.0.0/)
 4. ANSI/AAMI EC57: Testing and reporting performance results of cardiac
    rhythm and ST-segment measurement algorithms.
-5. Ghiasvand, P. «تشخیص کمپلکس QRS در سیگنال ECG» (bachelor's project
+5. Ghiasvand, P. <bdi lang="fa">«تشخیص کمپلکس QRS در سیگنال ECG»</bdi> (bachelor's project
    report, Islamic Azad University, Tehran East Branch, 2021) —
    [`docs/qrs-detection-report.pdf`](docs/qrs-detection-report.pdf).
 
