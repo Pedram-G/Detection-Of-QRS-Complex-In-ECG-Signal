@@ -1,0 +1,2133 @@
+{
+  "protocol": {
+    "database": "QT Database (PhysioNet qtdb 1.0.0)",
+    "channel": "first channel of each record",
+    "matching_tolerance_ms": 150,
+    "manual_q1c": "selected beats only; sensitivity only is meaningful",
+    "automatic_pu0": "automatic annotations, not manual ground truth"
+  },
+  "manual_q1c_sensitivity": {
+    "records": 105,
+    "annotated_beats": 3623,
+    "tp": 3620,
+    "fn": 3,
+    "gross_sensitivity": 0.999171956941761,
+    "average_sensitivity": 0.9994285714285714
+  },
+  "automatic_pu0": {
+    "records": 105,
+    "beats": 111031,
+    "tp": 110836,
+    "fp": 1153,
+    "fn": 195,
+    "gross_sensitivity": 0.9982437337320208,
+    "gross_positive_predictivity": 0.9897043459625499,
+    "average_sensitivity": 0.9979721770890689,
+    "average_positive_predictivity": 0.9916015350440236,
+    "failure_rate": 0.012140753483261432
+  },
+  "per_record_manual": [
+    {
+      "record": "sel100",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1104,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.026455026455026454
+    },
+    {
+      "record": "sel102",
+      "channel": "V5",
+      "beats": 85,
+      "tp": 85,
+      "fp": 1003,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.078125
+    },
+    {
+      "record": "sel103",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1018,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02862595419847328
+    },
+    {
+      "record": "sel104",
+      "channel": "V5",
+      "beats": 77,
+      "tp": 77,
+      "fp": 1032,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.06943192064923355
+    },
+    {
+      "record": "sel114",
+      "channel": "V5",
+      "beats": 50,
+      "tp": 47,
+      "fp": 791,
+      "fn": 3,
+      "sensitivity": 0.94,
+      "positive_predictivity": 0.05608591885441527
+    },
+    {
+      "record": "sel116",
+      "channel": "MLII",
+      "beats": 50,
+      "tp": 50,
+      "fp": 1136,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04215851602023609
+    },
+    {
+      "record": "sel117",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 736,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.0391644908616188
+    },
+    {
+      "record": "sel123",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 725,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.039735099337748346
+    },
+    {
+      "record": "sel14046",
+      "channel": "ECG1",
+      "beats": 31,
+      "tp": 31,
+      "fp": 1232,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02454473475851148
+    },
+    {
+      "record": "sel14157",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1050,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.027777777777777776
+    },
+    {
+      "record": "sel14172",
+      "channel": "ECG1",
+      "beats": 50,
+      "tp": 50,
+      "fp": 613,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.07541478129713423
+    },
+    {
+      "record": "sel15814",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1005,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.028985507246376812
+    },
+    {
+      "record": "sel16265",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1001,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.029097963142580018
+    },
+    {
+      "record": "sel16272",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 821,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03525264394829612
+    },
+    {
+      "record": "sel16273",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1082,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02697841726618705
+    },
+    {
+      "record": "sel16420",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1033,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.028222013170272814
+    },
+    {
+      "record": "sel16483",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1056,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.027624309392265192
+    },
+    {
+      "record": "sel16539",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 892,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03253796095444685
+    },
+    {
+      "record": "sel16773",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 978,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02976190476190476
+    },
+    {
+      "record": "sel16786",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 894,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.032467532467532464
+    },
+    {
+      "record": "sel16795",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 731,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03942181340341656
+    },
+    {
+      "record": "sel17152",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1598,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.018427518427518427
+    },
+    {
+      "record": "sel17453",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1017,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02865329512893983
+    },
+    {
+      "record": "sel213",
+      "channel": "MLII",
+      "beats": 71,
+      "tp": 71,
+      "fp": 1570,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.043266301035953685
+    },
+    {
+      "record": "sel221",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1214,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.024115755627009645
+    },
+    {
+      "record": "sel223",
+      "channel": "MLII",
+      "beats": 31,
+      "tp": 31,
+      "fp": 1274,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02375478927203065
+    },
+    {
+      "record": "sel230",
+      "channel": "MLII",
+      "beats": 50,
+      "tp": 50,
+      "fp": 1027,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04642525533890436
+    },
+    {
+      "record": "sel231",
+      "channel": "MLII",
+      "beats": 50,
+      "tp": 50,
+      "fp": 682,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.06830601092896176
+    },
+    {
+      "record": "sel232",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 834,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.034722222222222224
+    },
+    {
+      "record": "sel233",
+      "channel": "MLII",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1500,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.0196078431372549
+    },
+    {
+      "record": "sel30",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 985,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.029556650246305417
+    },
+    {
+      "record": "sel301",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1322,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.022189349112426034
+    },
+    {
+      "record": "sel302",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1469,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.0200133422281521
+    },
+    {
+      "record": "sel306",
+      "channel": "ECG1",
+      "beats": 36,
+      "tp": 36,
+      "fp": 1003,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03464870067372473
+    },
+    {
+      "record": "sel307",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 823,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.035169988276670575
+    },
+    {
+      "record": "sel308",
+      "channel": "ECG1",
+      "beats": 50,
+      "tp": 50,
+      "fp": 1244,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03863987635239567
+    },
+    {
+      "record": "sel31",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1057,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.027598896044158234
+    },
+    {
+      "record": "sel310",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1979,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.014932802389248382
+    },
+    {
+      "record": "sel32",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1166,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02508361204013378
+    },
+    {
+      "record": "sel33",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 497,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.056925996204933584
+    },
+    {
+      "record": "sel34",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 867,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.033444816053511704
+    },
+    {
+      "record": "sel35",
+      "channel": "ECG1",
+      "beats": 31,
+      "tp": 31,
+      "fp": 928,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03232533889468196
+    },
+    {
+      "record": "sel36",
+      "channel": "ECG1",
+      "beats": 31,
+      "tp": 31,
+      "fp": 917,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03270042194092827
+    },
+    {
+      "record": "sel37",
+      "channel": "ECG1",
+      "beats": 50,
+      "tp": 50,
+      "fp": 620,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.07462686567164178
+    },
+    {
+      "record": "sel38",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1533,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.019193857965451054
+    },
+    {
+      "record": "sel39",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1143,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02557544757033248
+    },
+    {
+      "record": "sel40",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1038,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.028089887640449437
+    },
+    {
+      "record": "sel41",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1339,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02191380569758948
+    },
+    {
+      "record": "sel42",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1218,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02403846153846154
+    },
+    {
+      "record": "sel43",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1400,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02097902097902098
+    },
+    {
+      "record": "sel44",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1304,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.022488755622188907
+    },
+    {
+      "record": "sel45",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 941,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.030895983522142123
+    },
+    {
+      "record": "sel46",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 826,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.035046728971962614
+    },
+    {
+      "record": "sel47",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 856,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.033860045146726865
+    },
+    {
+      "record": "sel48",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1366,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02148997134670487
+    },
+    {
+      "record": "sel49",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 793,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03645200486026731
+    },
+    {
+      "record": "sel50",
+      "channel": "ECG1",
+      "beats": 32,
+      "tp": 32,
+      "fp": 629,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.048411497730711045
+    },
+    {
+      "record": "sel51",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 719,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04005340453938585
+    },
+    {
+      "record": "sel52",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1380,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02127659574468085
+    },
+    {
+      "record": "sel803",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 995,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02926829268292683
+    },
+    {
+      "record": "sel808",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 873,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03322259136212625
+    },
+    {
+      "record": "sel811",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 674,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04261363636363636
+    },
+    {
+      "record": "sel820",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1129,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.025884383088869714
+    },
+    {
+      "record": "sel821",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1526,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.019280205655526992
+    },
+    {
+      "record": "sel840",
+      "channel": "ECG1",
+      "beats": 70,
+      "tp": 70,
+      "fp": 1110,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.059322033898305086
+    },
+    {
+      "record": "sel847",
+      "channel": "ECG1",
+      "beats": 33,
+      "tp": 33,
+      "fp": 768,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04119850187265917
+    },
+    {
+      "record": "sel853",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1082,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02697841726618705
+    },
+    {
+      "record": "sel871",
+      "channel": "ECG1",
+      "beats": 70,
+      "tp": 70,
+      "fp": 847,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.07633587786259542
+    },
+    {
+      "record": "sel872",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 960,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.030303030303030304
+    },
+    {
+      "record": "sel873",
+      "channel": "ECG1",
+      "beats": 33,
+      "tp": 33,
+      "fp": 826,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03841676367869616
+    },
+    {
+      "record": "sel883",
+      "channel": "ECG1",
+      "beats": 30,
+      "tp": 30,
+      "fp": 863,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.0335946248600224
+    },
+    {
+      "record": "sel891",
+      "channel": "ECG1",
+      "beats": 71,
+      "tp": 71,
+      "fp": 1198,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.05594956658786446
+    },
+    {
+      "record": "sele0104",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 774,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03731343283582089
+    },
+    {
+      "record": "sele0106",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 866,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.033482142857142856
+    },
+    {
+      "record": "sele0107",
+      "channel": "D3",
+      "beats": 34,
+      "tp": 34,
+      "fp": 777,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04192355117139334
+    },
+    {
+      "record": "sele0110",
+      "channel": "V3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 842,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.034403669724770644
+    },
+    {
+      "record": "sele0111",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1629,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.018083182640144666
+    },
+    {
+      "record": "sele0112",
+      "channel": "D3",
+      "beats": 50,
+      "tp": 50,
+      "fp": 634,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.07309941520467836
+    },
+    {
+      "record": "sele0114",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 668,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04297994269340974
+    },
+    {
+      "record": "sele0116",
+      "channel": "V4",
+      "beats": 30,
+      "tp": 30,
+      "fp": 529,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.05366726296958855
+    },
+    {
+      "record": "sele0121",
+      "channel": "V4",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1402,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02094972067039106
+    },
+    {
+      "record": "sele0122",
+      "channel": "V4",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1384,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.021216407355021217
+    },
+    {
+      "record": "sele0124",
+      "channel": "V4",
+      "beats": 50,
+      "tp": 50,
+      "fp": 1071,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04460303300624442
+    },
+    {
+      "record": "sele0126",
+      "channel": "V4",
+      "beats": 30,
+      "tp": 30,
+      "fp": 916,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03171247357293869
+    },
+    {
+      "record": "sele0129",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 700,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.0410958904109589
+    },
+    {
+      "record": "sele0133",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 809,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03575685339690107
+    },
+    {
+      "record": "sele0136",
+      "channel": "D3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 779,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.037082818294190356
+    },
+    {
+      "record": "sele0166",
+      "channel": "V4",
+      "beats": 36,
+      "tp": 36,
+      "fp": 777,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.04428044280442804
+    },
+    {
+      "record": "sele0170",
+      "channel": "V4",
+      "beats": 30,
+      "tp": 30,
+      "fp": 867,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.033444816053511704
+    },
+    {
+      "record": "sele0203",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1217,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.024057738572574178
+    },
+    {
+      "record": "sele0210",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1033,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.028222013170272814
+    },
+    {
+      "record": "sele0211",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1545,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.01904761904761905
+    },
+    {
+      "record": "sele0303",
+      "channel": "V2-V3",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1015,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.028708133971291867
+    },
+    {
+      "record": "sele0405",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1185,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.024691358024691357
+    },
+    {
+      "record": "sele0406",
+      "channel": "CM5",
+      "beats": 31,
+      "tp": 31,
+      "fp": 928,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03232533889468196
+    },
+    {
+      "record": "sele0409",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1707,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.017271157167530225
+    },
+    {
+      "record": "sele0411",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1173,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02493765586034913
+    },
+    {
+      "record": "sele0509",
+      "channel": "V1-V2",
+      "beats": 30,
+      "tp": 30,
+      "fp": 998,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.029182879377431907
+    },
+    {
+      "record": "sele0603",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 839,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03452243958573072
+    },
+    {
+      "record": "sele0604",
+      "channel": "CM2",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1000,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.02912621359223301
+    },
+    {
+      "record": "sele0606",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1412,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.020804438280166437
+    },
+    {
+      "record": "sele0607",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1153,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.0253592561284869
+    },
+    {
+      "record": "sele0609",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1097,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.026619343389529725
+    },
+    {
+      "record": "sele0612",
+      "channel": "CM5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 721,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.03994673768308921
+    },
+    {
+      "record": "sele0704",
+      "channel": "V5",
+      "beats": 30,
+      "tp": 30,
+      "fp": 1060,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.027522935779816515
+    }
+  ],
+  "per_record_automatic": [
+    {
+      "record": "sel100",
+      "channel": "MLII",
+      "beats": 1134,
+      "tp": 1134,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel102",
+      "channel": "V5",
+      "beats": 1087,
+      "tp": 1087,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990808823529411
+    },
+    {
+      "record": "sel103",
+      "channel": "MLII",
+      "beats": 1047,
+      "tp": 1047,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990458015267175
+    },
+    {
+      "record": "sel104",
+      "channel": "V5",
+      "beats": 1095,
+      "tp": 1095,
+      "fp": 14,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9873760144274121
+    },
+    {
+      "record": "sel114",
+      "channel": "V5",
+      "beats": 868,
+      "tp": 833,
+      "fp": 5,
+      "fn": 35,
+      "sensitivity": 0.9596774193548387,
+      "positive_predictivity": 0.9940334128878282
+    },
+    {
+      "record": "sel116",
+      "channel": "MLII",
+      "beats": 1183,
+      "tp": 1183,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9974704890387859
+    },
+    {
+      "record": "sel117",
+      "channel": "MLII",
+      "beats": 765,
+      "tp": 765,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9986945169712794
+    },
+    {
+      "record": "sel123",
+      "channel": "MLII",
+      "beats": 751,
+      "tp": 751,
+      "fp": 4,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9947019867549669
+    },
+    {
+      "record": "sel14046",
+      "channel": "ECG1",
+      "beats": 1258,
+      "tp": 1257,
+      "fp": 6,
+      "fn": 1,
+      "sensitivity": 0.9992050874403816,
+      "positive_predictivity": 0.995249406175772
+    },
+    {
+      "record": "sel14157",
+      "channel": "ECG1",
+      "beats": 1080,
+      "tp": 1079,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9990740740740741,
+      "positive_predictivity": 0.9990740740740741
+    },
+    {
+      "record": "sel14172",
+      "channel": "ECG1",
+      "beats": 661,
+      "tp": 661,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9969834087481146
+    },
+    {
+      "record": "sel15814",
+      "channel": "ECG1",
+      "beats": 1034,
+      "tp": 1033,
+      "fp": 2,
+      "fn": 1,
+      "sensitivity": 0.9990328820116054,
+      "positive_predictivity": 0.9980676328502416
+    },
+    {
+      "record": "sel16265",
+      "channel": "ECG1",
+      "beats": 1030,
+      "tp": 1030,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990300678952473
+    },
+    {
+      "record": "sel16272",
+      "channel": "ECG1",
+      "beats": 849,
+      "tp": 849,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9976498237367802
+    },
+    {
+      "record": "sel16273",
+      "channel": "ECG1",
+      "beats": 1110,
+      "tp": 1110,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9982014388489209
+    },
+    {
+      "record": "sel16420",
+      "channel": "ECG1",
+      "beats": 1062,
+      "tp": 1062,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990592662276576
+    },
+    {
+      "record": "sel16483",
+      "channel": "ECG1",
+      "beats": 1085,
+      "tp": 1085,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990791896869244
+    },
+    {
+      "record": "sel16539",
+      "channel": "ECG1",
+      "beats": 919,
+      "tp": 919,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9967462039045553
+    },
+    {
+      "record": "sel16773",
+      "channel": "ECG1",
+      "beats": 1007,
+      "tp": 1007,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990079365079365
+    },
+    {
+      "record": "sel16786",
+      "channel": "ECG1",
+      "beats": 924,
+      "tp": 924,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel16795",
+      "channel": "ECG1",
+      "beats": 759,
+      "tp": 759,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9973718791064389
+    },
+    {
+      "record": "sel17152",
+      "channel": "ECG1",
+      "beats": 1626,
+      "tp": 1626,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9987714987714987
+    },
+    {
+      "record": "sel17453",
+      "channel": "ECG1",
+      "beats": 1045,
+      "tp": 1045,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9980897803247374
+    },
+    {
+      "record": "sel213",
+      "channel": "MLII",
+      "beats": 1640,
+      "tp": 1639,
+      "fp": 2,
+      "fn": 1,
+      "sensitivity": 0.999390243902439,
+      "positive_predictivity": 0.9987812309567337
+    },
+    {
+      "record": "sel221",
+      "channel": "MLII",
+      "beats": 1248,
+      "tp": 1242,
+      "fp": 2,
+      "fn": 6,
+      "sensitivity": 0.9951923076923077,
+      "positive_predictivity": 0.9983922829581994
+    },
+    {
+      "record": "sel223",
+      "channel": "MLII",
+      "beats": 1309,
+      "tp": 1305,
+      "fp": 0,
+      "fn": 4,
+      "sensitivity": 0.9969442322383499,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel230",
+      "channel": "MLII",
+      "beats": 1076,
+      "tp": 1076,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990714948932219
+    },
+    {
+      "record": "sel231",
+      "channel": "MLII",
+      "beats": 729,
+      "tp": 729,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9959016393442623
+    },
+    {
+      "record": "sel232",
+      "channel": "MLII",
+      "beats": 877,
+      "tp": 864,
+      "fp": 0,
+      "fn": 13,
+      "sensitivity": 0.9851767388825542,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel233",
+      "channel": "MLII",
+      "beats": 1525,
+      "tp": 1522,
+      "fp": 8,
+      "fn": 3,
+      "sensitivity": 0.9980327868852459,
+      "positive_predictivity": 0.9947712418300654
+    },
+    {
+      "record": "sel30",
+      "channel": "ECG1",
+      "beats": 1015,
+      "tp": 1014,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9990147783251232,
+      "positive_predictivity": 0.9990147783251232
+    },
+    {
+      "record": "sel301",
+      "channel": "ECG1",
+      "beats": 1349,
+      "tp": 1349,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9977810650887574
+    },
+    {
+      "record": "sel302",
+      "channel": "ECG1",
+      "beats": 1499,
+      "tp": 1498,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9993328885923949,
+      "positive_predictivity": 0.9993328885923949
+    },
+    {
+      "record": "sel306",
+      "channel": "ECG1",
+      "beats": 1039,
+      "tp": 1039,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel307",
+      "channel": "ECG1",
+      "beats": 851,
+      "tp": 851,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9976553341148886
+    },
+    {
+      "record": "sel308",
+      "channel": "ECG1",
+      "beats": 1292,
+      "tp": 1291,
+      "fp": 3,
+      "fn": 1,
+      "sensitivity": 0.9992260061919505,
+      "positive_predictivity": 0.9976816074188563
+    },
+    {
+      "record": "sel31",
+      "channel": "ECG1",
+      "beats": 1086,
+      "tp": 1086,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990800367985281
+    },
+    {
+      "record": "sel310",
+      "channel": "ECG1",
+      "beats": 2010,
+      "tp": 2008,
+      "fp": 1,
+      "fn": 2,
+      "sensitivity": 0.9990049751243781,
+      "positive_predictivity": 0.9995022399203584
+    },
+    {
+      "record": "sel32",
+      "channel": "ECG1",
+      "beats": 1194,
+      "tp": 1193,
+      "fp": 3,
+      "fn": 1,
+      "sensitivity": 0.9991624790619765,
+      "positive_predictivity": 0.9974916387959866
+    },
+    {
+      "record": "sel33",
+      "channel": "ECG1",
+      "beats": 523,
+      "tp": 523,
+      "fp": 4,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9924098671726755
+    },
+    {
+      "record": "sel34",
+      "channel": "ECG1",
+      "beats": 896,
+      "tp": 896,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9988851727982163
+    },
+    {
+      "record": "sel35",
+      "channel": "ECG1",
+      "beats": 889,
+      "tp": 854,
+      "fp": 105,
+      "fn": 35,
+      "sensitivity": 0.9606299212598425,
+      "positive_predictivity": 0.8905109489051095
+    },
+    {
+      "record": "sel36",
+      "channel": "ECG1",
+      "beats": 946,
+      "tp": 946,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9978902953586498
+    },
+    {
+      "record": "sel37",
+      "channel": "ECG1",
+      "beats": 667,
+      "tp": 665,
+      "fp": 5,
+      "fn": 2,
+      "sensitivity": 0.9970014992503748,
+      "positive_predictivity": 0.9925373134328358
+    },
+    {
+      "record": "sel38",
+      "channel": "ECG1",
+      "beats": 1561,
+      "tp": 1561,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9987204094689699
+    },
+    {
+      "record": "sel39",
+      "channel": "ECG1",
+      "beats": 1170,
+      "tp": 1169,
+      "fp": 4,
+      "fn": 1,
+      "sensitivity": 0.9991452991452991,
+      "positive_predictivity": 0.9965899403239556
+    },
+    {
+      "record": "sel40",
+      "channel": "ECG1",
+      "beats": 1068,
+      "tp": 1067,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9990636704119851,
+      "positive_predictivity": 0.9990636704119851
+    },
+    {
+      "record": "sel41",
+      "channel": "ECG1",
+      "beats": 1364,
+      "tp": 1363,
+      "fp": 6,
+      "fn": 1,
+      "sensitivity": 0.999266862170088,
+      "positive_predictivity": 0.9956172388604821
+    },
+    {
+      "record": "sel42",
+      "channel": "ECG1",
+      "beats": 1245,
+      "tp": 1244,
+      "fp": 4,
+      "fn": 1,
+      "sensitivity": 0.9991967871485944,
+      "positive_predictivity": 0.9967948717948718
+    },
+    {
+      "record": "sel43",
+      "channel": "ECG1",
+      "beats": 1428,
+      "tp": 1428,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9986013986013986
+    },
+    {
+      "record": "sel44",
+      "channel": "ECG1",
+      "beats": 1338,
+      "tp": 1332,
+      "fp": 2,
+      "fn": 6,
+      "sensitivity": 0.9955156950672646,
+      "positive_predictivity": 0.9985007496251874
+    },
+    {
+      "record": "sel45",
+      "channel": "ECG1",
+      "beats": 970,
+      "tp": 970,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9989701338825953
+    },
+    {
+      "record": "sel46",
+      "channel": "ECG1",
+      "beats": 851,
+      "tp": 851,
+      "fp": 5,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9941588785046729
+    },
+    {
+      "record": "sel47",
+      "channel": "ECG1",
+      "beats": 884,
+      "tp": 884,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9977426636568849
+    },
+    {
+      "record": "sel48",
+      "channel": "ECG1",
+      "beats": 1397,
+      "tp": 1395,
+      "fp": 1,
+      "fn": 2,
+      "sensitivity": 0.9985683607730852,
+      "positive_predictivity": 0.9992836676217765
+    },
+    {
+      "record": "sel49",
+      "channel": "ECG1",
+      "beats": 832,
+      "tp": 822,
+      "fp": 1,
+      "fn": 10,
+      "sensitivity": 0.9879807692307693,
+      "positive_predictivity": 0.9987849331713244
+    },
+    {
+      "record": "sel50",
+      "channel": "ECG1",
+      "beats": 656,
+      "tp": 656,
+      "fp": 5,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9924357034795764
+    },
+    {
+      "record": "sel51",
+      "channel": "ECG1",
+      "beats": 748,
+      "tp": 748,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9986648865153538
+    },
+    {
+      "record": "sel52",
+      "channel": "ECG1",
+      "beats": 1411,
+      "tp": 1410,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9992912827781715,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel803",
+      "channel": "ECG1",
+      "beats": 1025,
+      "tp": 1025,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sel808",
+      "channel": "ECG1",
+      "beats": 902,
+      "tp": 902,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9988925802879292
+    },
+    {
+      "record": "sel811",
+      "channel": "ECG1",
+      "beats": 701,
+      "tp": 701,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9957386363636364
+    },
+    {
+      "record": "sel820",
+      "channel": "ECG1",
+      "beats": 1157,
+      "tp": 1157,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.998274374460742
+    },
+    {
+      "record": "sel821",
+      "channel": "ECG1",
+      "beats": 1556,
+      "tp": 1554,
+      "fp": 2,
+      "fn": 2,
+      "sensitivity": 0.9987146529562982,
+      "positive_predictivity": 0.9987146529562982
+    },
+    {
+      "record": "sel840",
+      "channel": "ECG1",
+      "beats": 1178,
+      "tp": 1178,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9983050847457627
+    },
+    {
+      "record": "sel847",
+      "channel": "ECG1",
+      "beats": 800,
+      "tp": 800,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9987515605493134
+    },
+    {
+      "record": "sel853",
+      "channel": "ECG1",
+      "beats": 1111,
+      "tp": 1111,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9991007194244604
+    },
+    {
+      "record": "sel871",
+      "channel": "ECG1",
+      "beats": 915,
+      "tp": 915,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9978189749182116
+    },
+    {
+      "record": "sel872",
+      "channel": "ECG1",
+      "beats": 988,
+      "tp": 988,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.997979797979798
+    },
+    {
+      "record": "sel873",
+      "channel": "ECG1",
+      "beats": 857,
+      "tp": 857,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9976717112922002
+    },
+    {
+      "record": "sel883",
+      "channel": "ECG1",
+      "beats": 891,
+      "tp": 891,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9977603583426652
+    },
+    {
+      "record": "sel891",
+      "channel": "ECG1",
+      "beats": 1265,
+      "tp": 1261,
+      "fp": 8,
+      "fn": 4,
+      "sensitivity": 0.9968379446640316,
+      "positive_predictivity": 0.9936958234830575
+    },
+    {
+      "record": "sele0104",
+      "channel": "D3",
+      "beats": 801,
+      "tp": 801,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.996268656716418
+    },
+    {
+      "record": "sele0106",
+      "channel": "D3",
+      "beats": 894,
+      "tp": 893,
+      "fp": 3,
+      "fn": 1,
+      "sensitivity": 0.9988814317673378,
+      "positive_predictivity": 0.9966517857142857
+    },
+    {
+      "record": "sele0107",
+      "channel": "D3",
+      "beats": 812,
+      "tp": 811,
+      "fp": 0,
+      "fn": 1,
+      "sensitivity": 0.9987684729064039,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sele0110",
+      "channel": "V3",
+      "beats": 870,
+      "tp": 870,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9977064220183486
+    },
+    {
+      "record": "sele0111",
+      "channel": "D3",
+      "beats": 906,
+      "tp": 897,
+      "fp": 762,
+      "fn": 9,
+      "sensitivity": 0.9900662251655629,
+      "positive_predictivity": 0.5406871609403255
+    },
+    {
+      "record": "sele0112",
+      "channel": "D3",
+      "beats": 684,
+      "tp": 683,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9985380116959064,
+      "positive_predictivity": 0.9985380116959064
+    },
+    {
+      "record": "sele0114",
+      "channel": "D3",
+      "beats": 696,
+      "tp": 696,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.997134670487106
+    },
+    {
+      "record": "sele0116",
+      "channel": "V4",
+      "beats": 556,
+      "tp": 556,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9946332737030411
+    },
+    {
+      "record": "sele0121",
+      "channel": "V4",
+      "beats": 1432,
+      "tp": 1429,
+      "fp": 3,
+      "fn": 3,
+      "sensitivity": 0.9979050279329609,
+      "positive_predictivity": 0.9979050279329609
+    },
+    {
+      "record": "sele0122",
+      "channel": "V4",
+      "beats": 1412,
+      "tp": 1412,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9985855728429985
+    },
+    {
+      "record": "sele0124",
+      "channel": "V4",
+      "beats": 1120,
+      "tp": 1120,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9991079393398751
+    },
+    {
+      "record": "sele0126",
+      "channel": "V4",
+      "beats": 944,
+      "tp": 944,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9978858350951374
+    },
+    {
+      "record": "sele0129",
+      "channel": "D3",
+      "beats": 698,
+      "tp": 664,
+      "fp": 66,
+      "fn": 34,
+      "sensitivity": 0.9512893982808023,
+      "positive_predictivity": 0.9095890410958904
+    },
+    {
+      "record": "sele0133",
+      "channel": "D3",
+      "beats": 839,
+      "tp": 839,
+      "fp": 0,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 1.0
+    },
+    {
+      "record": "sele0136",
+      "channel": "D3",
+      "beats": 806,
+      "tp": 806,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9962917181705809
+    },
+    {
+      "record": "sele0166",
+      "channel": "V4",
+      "beats": 810,
+      "tp": 810,
+      "fp": 3,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.996309963099631
+    },
+    {
+      "record": "sele0170",
+      "channel": "V4",
+      "beats": 895,
+      "tp": 895,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9977703455964325
+    },
+    {
+      "record": "sele0203",
+      "channel": "CM5",
+      "beats": 1245,
+      "tp": 1245,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9983961507618284
+    },
+    {
+      "record": "sele0210",
+      "channel": "CM5",
+      "beats": 1061,
+      "tp": 1061,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9981185324553151
+    },
+    {
+      "record": "sele0211",
+      "channel": "CM5",
+      "beats": 1574,
+      "tp": 1574,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9993650793650793
+    },
+    {
+      "record": "sele0303",
+      "channel": "V2-V3",
+      "beats": 1043,
+      "tp": 1043,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9980861244019139
+    },
+    {
+      "record": "sele0405",
+      "channel": "CM5",
+      "beats": 1214,
+      "tp": 1214,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9991769547325103
+    },
+    {
+      "record": "sele0406",
+      "channel": "CM5",
+      "beats": 957,
+      "tp": 957,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9979144942648592
+    },
+    {
+      "record": "sele0409",
+      "channel": "CM5",
+      "beats": 1739,
+      "tp": 1736,
+      "fp": 1,
+      "fn": 3,
+      "sensitivity": 0.9982748706152962,
+      "positive_predictivity": 0.9994242947610823
+    },
+    {
+      "record": "sele0411",
+      "channel": "CM5",
+      "beats": 1201,
+      "tp": 1201,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.99833748960931
+    },
+    {
+      "record": "sele0509",
+      "channel": "V1-V2",
+      "beats": 1027,
+      "tp": 1027,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9990272373540856
+    },
+    {
+      "record": "sele0603",
+      "channel": "CM5",
+      "beats": 867,
+      "tp": 867,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.997698504027618
+    },
+    {
+      "record": "sele0604",
+      "channel": "CM2",
+      "beats": 1030,
+      "tp": 1029,
+      "fp": 1,
+      "fn": 1,
+      "sensitivity": 0.9990291262135922,
+      "positive_predictivity": 0.9990291262135922
+    },
+    {
+      "record": "sele0606",
+      "channel": "CM5",
+      "beats": 1441,
+      "tp": 1440,
+      "fp": 2,
+      "fn": 1,
+      "sensitivity": 0.9993060374739764,
+      "positive_predictivity": 0.9986130374479889
+    },
+    {
+      "record": "sele0607",
+      "channel": "CM5",
+      "beats": 1182,
+      "tp": 1182,
+      "fp": 1,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9991546914623838
+    },
+    {
+      "record": "sele0609",
+      "channel": "CM5",
+      "beats": 1125,
+      "tp": 1125,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9982253771073647
+    },
+    {
+      "record": "sele0612",
+      "channel": "CM5",
+      "beats": 749,
+      "tp": 749,
+      "fp": 2,
+      "fn": 0,
+      "sensitivity": 1.0,
+      "positive_predictivity": 0.9973368841544608
+    },
+    {
+      "record": "sele0704",
+      "channel": "V5",
+      "beats": 1093,
+      "tp": 1089,
+      "fp": 1,
+      "fn": 4,
+      "sensitivity": 0.9963403476669717,
+      "positive_predictivity": 0.9990825688073395
+    }
+  ]
+}
