@@ -127,6 +127,58 @@ clinical HRV):
 See [`DETECTOR_CARD.md`](DETECTOR_CARD.md) for intended use, failure
 modes and limitations in one place.
 
+
+## Second dataset: QT Database
+
+The same detector and protocol (first channel, +/-150 ms) on the
+PhysioNet QT Database (105 records, 250 Hz, `qrs-qt`,
+[`results/qt_results.json`](results/qt_results.json)). The manual
+`q1c` annotations cover only selected beats (~35 per record), so
+sensitivity is reported on those and positive predictivity is not
+meaningful against them; the automatic `pu0` annotations cover all
+beats but are not manual ground truth:
+
+| Reference | Beats | Sensitivity | Positive predictivity |
+|---|---|---|---|
+| Manual `q1c` (selected beats) | 3,623 | **99.92%** | — |
+| Automatic `pu0` (all beats) | 111,031 | 99.82% | 98.97% |
+
+QT records carry a DC offset of about 5 mV; the detector removes the
+median before filtering, without which the filter start-up transient
+poisons threshold learning and most beats are missed. MIT-BIH results
+above are unchanged by that fix. QT is a cleaner, mostly normal-rhythm
+database than MIT-BIH, so the higher numbers are expected and are not
+comparable head-to-head.
+
+## Parameter sensitivity
+
+One parameter at a time around the 1985 defaults, all 48 MIT-BIH
+records (`qrs-sensitivity`, [`results/sensitivity.csv`](results/sensitivity.csv)):
+
+| Parameter | Values | Sensitivity | Positive predictivity | Failure |
+|---|---|---|---|---|
+| Threshold factor | 0.15 / **0.25** / 0.35 | 99.34 / **98.97** / 98.18% | 99.12 / **99.45** / 99.58% | 1.54 / **1.58** / 2.23% |
+| Refractory | 160 / **200** / 240 ms | 98.99 / **98.97** / 99.07% | 99.31 / **99.45** / 99.53% | 1.70 / **1.58** / 1.40% |
+| Integration window | 120 / **150** / 180 ms | 99.00 / **98.97** / 99.16% | 99.53 / **99.45** / 99.35% | 1.46 / **1.58** / 1.49% |
+| Search-back factor | 1.40 / **1.66** / 1.90 | 99.20 / **98.97** / 98.79% | 99.43 / **99.45** / 99.45% | 1.37 / **1.58** / 1.76% |
+
+![Parameter sensitivity](results/sensitivity.png)
+
+The defaults sit near a broad optimum: no single change transforms
+the result, and the largest gains (search-back 1.40, refractory
+240 ms) would be tuning on the evaluation database, so the published
+1985 values are kept. Parameters are exposed as `DetectorParams` for
+experimentation.
+
+## Streaming and interactive demo
+
+`StreamingDetector` accepts chunks of any size and emits R peaks with
+bounded latency (2 s by default) and bounded memory; on synthetic
+ECG its output matches the batch detector exactly. A local Gradio
+demo (`pip install -e ".[demo]"`, then `python app.py`) plots an
+uploaded single-lead ECG with detected peaks, heart rate and HRV
+summary, and cross-checks the streaming path on the same signal.
+
 ## Method
 
 Faithful to Pan & Tompkins (1985) and to the implementation described in
@@ -178,6 +230,8 @@ qrs-evaluate            # per-record + overall Se/+P, FN by beat type -> results
 qrs-compare             # WFDB XQRS + second-channel robustness -> results/
 qrs-benchmark           # runtime per record, x-real-time -> results/
 qrs-hrv                 # RR/HRV demo on record 100 -> results/
+qrs-qt                  # QT Database second-dataset evaluation -> results/
+qrs-sensitivity         # parameter sensitivity on MIT-BIH -> results/
 qrs-figure              # pipeline-stage figure -> results/pipeline_stages.png
 ```
 
@@ -199,6 +253,9 @@ src/qrs_detection/
   compare.py    WFDB XQRS comparator + second-channel robustness
   benchmark.py  runtime benchmark (ms/record, x-real-time)
   hrv.py        RR-interval / HRV downstream demo
+  streaming.py  chunked streaming detector, bounded latency/memory
+  qt.py         QT Database second-dataset evaluation
+  sensitivity.py  one-at-a-time parameter sensitivity
   plotting.py   pipeline-stage figure
 tests/          synthetic-ECG and filter tests (no dataset needed)
 results/        MIT-BIH results (CSV/JSON), comparison, benchmark, figures
@@ -224,12 +281,15 @@ docs/           original bachelor's report (Persian, 2021)
 1. Pan, J. & Tompkins, W. J. "A Real-Time QRS Detection Algorithm."
    *IEEE Transactions on Biomedical Engineering* BME-32(3), 230–236, 1985.
    [doi:10.1109/TBME.1985.325532](https://doi.org/10.1109/TBME.1985.325532)
-2. Moody, G. B. & Mark, R. G. "The impact of the MIT-BIH Arrhythmia
+2. Laguna, P. et al. "A database for evaluation of algorithms for
+   measurement of QT and other waveform intervals in the ECG."
+   *Computers in Cardiology*, 1997. Database: [PhysioNet qtdb 1.0.0](https://physionet.org/content/qtdb/1.0.0/)
+3. Moody, G. B. & Mark, R. G. "The impact of the MIT-BIH Arrhythmia
    Database." *IEEE Engineering in Medicine and Biology Magazine* 20(3),
    45–50, 2001. Database: [PhysioNet mitdb 1.0.0](https://physionet.org/content/mitdb/1.0.0/)
-3. ANSI/AAMI EC57: Testing and reporting performance results of cardiac
+4. ANSI/AAMI EC57: Testing and reporting performance results of cardiac
    rhythm and ST-segment measurement algorithms.
-4. Ghiasvand, P. «تشخیص کمپلکس QRS در سیگنال ECG» (bachelor's project
+5. Ghiasvand, P. «تشخیص کمپلکس QRS در سیگنال ECG» (bachelor's project
    report, Islamic Azad University, Tehran East Branch, 2021) —
    [`docs/qrs-detection-report.pdf`](docs/qrs-detection-report.pdf).
 
