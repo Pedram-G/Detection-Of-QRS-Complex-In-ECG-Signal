@@ -1,0 +1,149 @@
+{
+  "protocol": "MIT-BIH all 48 records, first channel, +/-150 ms, one parameter varied at a time around the 1985 defaults",
+  "rows": [
+    {
+      "parameter": "threshold_factor",
+      "value": 0.15,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108771,
+      "fp": 964,
+      "fn": 723,
+      "sensitivity": 0.9933968984601896,
+      "positive_predictivity": 0.9912152002551602,
+      "failure_rate": 0.015407236926224269
+    },
+    {
+      "parameter": "threshold_factor",
+      "value": 0.25,
+      "is_default": true,
+      "beats": 109494,
+      "tp": 108365,
+      "fp": 598,
+      "fn": 1129,
+      "sensitivity": 0.9896889327269074,
+      "positive_predictivity": 0.9945118985343648,
+      "failure_rate": 0.01577255374723729
+    },
+    {
+      "parameter": "threshold_factor",
+      "value": 0.35,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 107499,
+      "fp": 451,
+      "fn": 1995,
+      "sensitivity": 0.9817798235519755,
+      "positive_predictivity": 0.9958221398795739,
+      "failure_rate": 0.02233912360494639
+    },
+    {
+      "parameter": "refractory_ms",
+      "value": 160.0,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108386,
+      "fp": 751,
+      "fn": 1108,
+      "sensitivity": 0.9898807240579393,
+      "positive_predictivity": 0.9931187406654022,
+      "failure_rate": 0.01697809925658027
+    },
+    {
+      "parameter": "refractory_ms",
+      "value": 200.0,
+      "is_default": true,
+      "beats": 109494,
+      "tp": 108365,
+      "fp": 598,
+      "fn": 1129,
+      "sensitivity": 0.9896889327269074,
+      "positive_predictivity": 0.9945118985343648,
+      "failure_rate": 0.01577255374723729
+    },
+    {
+      "parameter": "refractory_ms",
+      "value": 240.0,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108474,
+      "fp": 511,
+      "fn": 1020,
+      "sensitivity": 0.9906844210641679,
+      "positive_predictivity": 0.9953112813689957,
+      "failure_rate": 0.013982501324273476
+    },
+    {
+      "parameter": "integration_ms",
+      "value": 120.0,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108403,
+      "fp": 507,
+      "fn": 1091,
+      "sensitivity": 0.9900359837068697,
+      "positive_predictivity": 0.9953447800936553,
+      "failure_rate": 0.01459440699947029
+    },
+    {
+      "parameter": "integration_ms",
+      "value": 150.0,
+      "is_default": true,
+      "beats": 109494,
+      "tp": 108365,
+      "fp": 598,
+      "fn": 1129,
+      "sensitivity": 0.9896889327269074,
+      "positive_predictivity": 0.9945118985343648,
+      "failure_rate": 0.01577255374723729
+    },
+    {
+      "parameter": "integration_ms",
+      "value": 180.0,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108569,
+      "fp": 708,
+      "fn": 925,
+      "sensitivity": 0.9915520485140739,
+      "positive_predictivity": 0.993521052005454,
+      "failure_rate": 0.014914059217856686
+    },
+    {
+      "parameter": "searchback_factor",
+      "value": 1.4,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108618,
+      "fp": 627,
+      "fn": 876,
+      "sensitivity": 0.9919995616198147,
+      "positive_predictivity": 0.994260606892764,
+      "failure_rate": 0.013726779549564359
+    },
+    {
+      "parameter": "searchback_factor",
+      "value": 1.66,
+      "is_default": true,
+      "beats": 109494,
+      "tp": 108365,
+      "fp": 598,
+      "fn": 1129,
+      "sensitivity": 0.9896889327269074,
+      "positive_predictivity": 0.9945118985343648,
+      "failure_rate": 0.01577255374723729
+    },
+    {
+      "parameter": "searchback_factor",
+      "value": 1.9,
+      "is_default": false,
+      "beats": 109494,
+      "tp": 108165,
+      "fp": 599,
+      "fn": 1329,
+      "sensitivity": 0.9878623486218423,
+      "positive_predictivity": 0.9944926630134971,
+      "failure_rate": 0.017608270772827735
+    }
+  ]
+}
