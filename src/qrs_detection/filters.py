@@ -70,12 +70,14 @@ def moving_window_integration(x: np.ndarray, window: int = MWI_WINDOW) -> np.nda
     return (csum[idx + 1] - csum[lo]) / window
 
 
-def pan_tompkins_stages(x: np.ndarray) -> dict[str, np.ndarray]:
+def pan_tompkins_stages(
+    x: np.ndarray, integration_window: int = MWI_WINDOW
+) -> dict[str, np.ndarray]:
     """Run the linear/non-linear stages; returns every intermediate signal."""
     bp = bandpass(x)
     deriv = derivative(bp)
     squared = deriv**2
-    integrated = moving_window_integration(squared)
+    integrated = moving_window_integration(squared, window=integration_window)
     return {
         "bandpass": bp,
         "derivative": deriv,

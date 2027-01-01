@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "qrs-detection-pan-tompkins"
-version = "1.1.0"
+version = "1.2.0"
 description = "Pan-Tompkins QRS detection rebuilt in Python from the original bachelor's project, evaluated on the MIT-BIH Arrhythmia Database (sensitivity and positive predictivity per ANSI/AAMI EC57)."
 authors = [{ name = "Pedram Ghiasvand" }]
 keywords = ["ecg", "qrs-detection", "pan-tompkins", "mit-bih", "biomedical-signal-processing", "physionet"]
@@ -37,6 +37,9 @@ Issues = "https://github.com/Pedram-G/qrs-detection-pan-tompkins/issues"
 eval = [
     "wfdb>=4.1",
 ]
+demo = [
+    "gradio>=4.0",
+]
 dev = [
     "pytest>=8.0",
     "ruff>=0.8",
@@ -49,6 +52,8 @@ qrs-figure = "qrs_detection.plotting:main"
 qrs-compare = "qrs_detection.compare:main"
 qrs-benchmark = "qrs_detection.benchmark:main"
 qrs-hrv = "qrs_detection.hrv:main"
+qrs-qt = "qrs_detection.qt:main"
+qrs-sensitivity = "qrs_detection.sensitivity:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

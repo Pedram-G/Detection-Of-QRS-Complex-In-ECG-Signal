@@ -40,13 +40,18 @@ verification and is never committed. Reproduce with
 `pip install -e ".[eval]"`, `qrs-download`, `qrs-evaluate`,
 `qrs-compare`, `qrs-benchmark`, `qrs-hrv`.
 
-## Headline performance (v1.1.0)
+## Headline performance (v1.2.0)
 
 | Configuration | Se (48) | +P (48) | Se (AAMI 44) | +P (AAMI 44) |
 |---|---|---|---|---|
 | This detector, channel 1 | 98.97% | 99.45% | 98.91% | 99.42% |
 | WFDB XQRS, channel 1 | 99.19% | 99.30% | 99.13% | 99.26% |
 | This detector, channel 2 | 89.29% | 93.91% | 90.93% | 96.36% |
+
+Second dataset (QT Database, 105 records): sensitivity 99.92% on
+3,623 manually annotated selected beats; 99.82% / 98.97% against the
+automatic all-beat annotations. Parameter sensitivity and the
+streaming detector are documented in the README.
 
 Total failure rate (FP+FN)/beats: this detector 1.58%, XQRS 1.52%,
 Pan & Tompkins (1985) 0.675% on their beat count and setup — see the
