@@ -119,3 +119,35 @@ def test_hrv_measures_on_regular_rhythm():
     assert measures["mean_hr_bpm"] == pytest.approx(60.0)
     assert measures["sdnn_ms"] == pytest.approx(0.0)
     assert measures["rmssd_ms"] == pytest.approx(0.0)
+
+
+def test_streaming_matches_batch():
+    from qrs_detection.streaming import StreamingDetector
+
+    signal, reference = synthetic_ecg(fs=360, seconds=60)
+    streamer = StreamingDetector(fs=360)
+    emitted = [streamer.push(signal[i : i + 360]) for i in range(0, len(signal), 360)]
+    emitted.append(streamer.flush())
+    peaks = np.concatenate(emitted)
+    tp, fp, fn = match_detections(reference, peaks, tolerance=54)
+    assert (fp, fn) == (0, 0)
+    assert tp == len(reference)
+
+
+def test_detector_params_change_behaviour():
+    from qrs_detection.detector import DetectorParams
+
+    signal, reference = synthetic_ecg(fs=360)
+    default = detect_qrs(signal, fs=360)
+    explicit = detect_qrs(signal, fs=360, params=DetectorParams())
+    assert np.array_equal(default.r_peaks, explicit.r_peaks)
+    # A very long refractory period must suppress real beats.
+    blind = detect_qrs(signal, fs=360, params=DetectorParams(refractory_ms=900))
+    assert len(blind.r_peaks) < len(reference)
+
+
+def test_dc_offset_does_not_break_detection():
+    signal, reference = synthetic_ecg(fs=360)
+    result = detect_qrs(signal + 5.0, fs=360)
+    tp, fp, fn = match_detections(reference, result.r_peaks, tolerance=54)
+    assert (fp, fn) == (0, 0)

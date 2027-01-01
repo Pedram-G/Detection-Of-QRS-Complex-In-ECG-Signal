@@ -26,6 +26,26 @@ from scipy.signal import find_peaks, resample_poly
 from .filters import BANDPASS_DELAY, DESIGN_FS, pan_tompkins_stages
 
 REFRACTORY = int(0.200 * DESIGN_FS)  # 200 ms blanking
+
+
+@dataclass(frozen=True)
+class DetectorParams:
+    """Tunable decision parameters; defaults are the 1985 values."""
+
+    threshold_factor: float = 0.25  # I1 = NPKI + factor * (SPKI - NPKI)
+    refractory_ms: float = 200.0
+    integration_ms: float = 150.0
+    searchback_factor: float = 1.66
+
+    @property
+    def refractory_samples(self) -> int:
+        return int(round(self.refractory_ms / 1000 * DESIGN_FS))
+
+    @property
+    def integration_samples(self) -> int:
+        return max(1, int(round(self.integration_ms / 1000 * DESIGN_FS)))
+
+
 T_WAVE_END = int(0.360 * DESIGN_FS)  # T-wave window ends 360 ms after QRS
 LEARNING_SAMPLES = 2 * DESIGN_FS  # learning phase 1: first 2 s
 
@@ -52,7 +72,10 @@ class DetectionResult:
 class _DecisionLogic:
     """Stateful Pan-Tompkins decision algorithm over candidate peaks."""
 
-    def __init__(self, stages: dict[str, np.ndarray]) -> None:
+    def __init__(
+        self, stages: dict[str, np.ndarray], params: DetectorParams | None = None
+    ) -> None:
+        self.params = params or DetectorParams()
         integrated = stages["integrated"]
         bandpass = stages["bandpass"]
         learn_i = integrated[:LEARNING_SAMPLES]
@@ -72,7 +95,7 @@ class _DecisionLogic:
     # -- thresholds -----------------------------------------------------
     @property
     def threshold_i1(self) -> float:
-        value = self.npki + 0.25 * (self.spki - self.npki)
+        value = self.npki + self.params.threshold_factor * (self.spki - self.npki)
         return 0.5 * value if self.irregular else value
 
     @property
@@ -81,7 +104,7 @@ class _DecisionLogic:
 
     @property
     def threshold_f1(self) -> float:
-        value = self.npkf + 0.25 * (self.spkf - self.npkf)
+        value = self.npkf + self.params.threshold_factor * (self.spkf - self.npkf)
         return 0.5 * value if self.irregular else value
 
     @property
@@ -143,7 +166,7 @@ class _DecisionLogic:
         if not pool or not self.qrs:
             return False
         best = max(pool, key=lambda c: c.peak_i)
-        if best.index - self.qrs[-1].index < REFRACTORY:
+        if best.index - self.qrs[-1].index < self.params.refractory_samples:
             return False
         self._accept_qrs(best, searchback=True)
         return True
@@ -156,7 +179,10 @@ class _DecisionLogic:
             # is excluded from the pool and processed normally afterwards;
             # a weak current peak may itself be the missed QRS.
             while self.qrs and (avg := self.rr_average) is not None:
-                if cand.index - self.qrs[-1].index <= 1.66 * avg:
+                if (
+                    cand.index - self.qrs[-1].index
+                    <= self.params.searchback_factor * avg
+                ):
                     break
                 strong = (
                     cand.peak_i > self.threshold_i1 and cand.peak_f > self.threshold_f1
@@ -169,7 +195,7 @@ class _DecisionLogic:
                 continue  # current peak was accepted by search-back
             if self.qrs:
                 dt = cand.index - self.qrs[-1].index
-                if dt < REFRACTORY:
+                if dt < self.params.refractory_samples:
                     continue  # refractory blanking: ignore entirely
                 if dt <= T_WAVE_END and cand.slope < 0.5 * self.qrs[-1].slope:
                     self._accept_noise(cand)  # T wave, not a QRS
@@ -188,11 +214,14 @@ class _DecisionLogic:
         return self.qrs
 
 
-def _candidates(stages: dict[str, np.ndarray]) -> list[Candidate]:
+def _candidates(
+    stages: dict[str, np.ndarray], params: DetectorParams | None = None
+) -> list[Candidate]:
+    params = params or DetectorParams()
     integrated = stages["integrated"]
     bandpass = stages["bandpass"]
     derivative = stages["derivative"]
-    peaks, _ = find_peaks(integrated, distance=REFRACTORY // 2)
+    peaks, _ = find_peaks(integrated, distance=max(1, params.refractory_samples // 2))
     out = []
     for peak in peaks:
         # The integrated peak lags the R wave; search the preceding window
@@ -237,15 +266,21 @@ def resample_to_design_rate(signal: np.ndarray, fs: float) -> np.ndarray:
     )
 
 
-def detect_qrs(signal: np.ndarray, fs: float) -> DetectionResult:
+def detect_qrs(
+    signal: np.ndarray, fs: float, params: DetectorParams | None = None
+) -> DetectionResult:
     """Detect QRS complexes; returns R-peak indices at the input rate."""
     signal = np.asarray(signal, dtype=float)
     if signal.ndim != 1 or len(signal) == 0:
         raise ValueError("signal must be a non-empty 1-D array")
     signal_200 = resample_to_design_rate(signal, fs)
-    stages = pan_tompkins_stages(signal_200)
-    logic = _DecisionLogic(stages)
-    qrs = logic.process(_candidates(stages))
+    # Remove DC offset: some databases (e.g. QT) carry a ~5 mV baseline,
+    # whose filter start-up transient would poison threshold learning.
+    signal_200 = signal_200 - np.median(signal_200)
+    params = params or DetectorParams()
+    stages = pan_tompkins_stages(signal_200, params.integration_samples)
+    logic = _DecisionLogic(stages, params)
+    qrs = logic.process(_candidates(stages, params))
     r_200 = _refine_r_peaks(signal_200, stages, qrs)
     r_orig = np.round(r_200 * (fs / DESIGN_FS)).astype(int)
     r_orig = np.clip(r_orig, 0, len(signal) - 1)
